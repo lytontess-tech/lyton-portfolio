@@ -4,7 +4,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LYTON | Creativity Meets Technology</title>
+<title>Nakawoojwa Lyton | Creativity Meets Technology</title>
 
 <style>
 * {
@@ -16,25 +16,26 @@
 
 body {
     font-family: Arial, sans-serif;
-    background: #080d1b;
+    background: #071426;
     color: #ffffff;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 header {
-    padding: 22px 8%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background: #0d1528;
+    padding: 20px 8%;
+    background: #091a30;
     position: sticky;
     top: 0;
     z-index: 10;
+    border-bottom: 1px solid #163957;
 }
 
 .logo {
-    color: #35c5ff;
-    font-size: 27px;
+    color: #38d9ff;
+    font-size: 25px;
     font-weight: bold;
     letter-spacing: 3px;
 }
@@ -42,130 +43,128 @@ header {
 nav a {
     color: white;
     text-decoration: none;
-    margin-left: 22px;
+    margin-left: 20px;
     font-size: 14px;
 }
 
 nav a:hover {
-    color: #35c5ff;
+    color: #38d9ff;
+}
+
+section {
+    padding: 80px 10%;
 }
 
 .hero {
-    min-height: 480px;
-    padding: 120px 8%;
+    min-height: 85vh;
     display: flex;
     flex-direction: column;
     justify-content: center;
-    background: linear-gradient(120deg, #101e3c, #080d1b);
+    align-items: flex-start;
+    background: radial-gradient(circle at top right, #123b61, #071426 60%);
+}
+
+.tag {
+    color: #38d9ff;
+    letter-spacing: 4px;
+    font-size: 13px;
+    font-weight: bold;
 }
 
 .hero h1 {
-    font-size: clamp(38px, 7vw, 65px);
+    font-size: clamp(38px, 7vw, 68px);
     line-height: 1.15;
-    max-width: 750px;
+    margin: 20px 0;
 }
 
 .hero h1 span {
-    color: #35c5ff;
+    color: #38d9ff;
 }
 
 .hero p {
-    color: #b8c5d9;
-    margin-top: 20px;
-    max-width: 550px;
+    max-width: 600px;
+    color: #c1d1df;
+    font-size: 18px;
 }
 
-.section {
-    padding: 75px 8%;
+.btn {
+    display: inline-block;
+    margin-top: 28px;
+    padding: 12px 25px;
+    background: #20bfe9;
+    color: #071426;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
 }
 
-.section h2 {
+h2 {
     font-size: 32px;
     margin-bottom: 20px;
+    color: #38d9ff;
 }
 
-.section h2 span {
-    color: #35c5ff;
+p {
+    color: #c1d1df;
 }
 
-.description {
-    color: #b8c5d9;
-    max-width: 750px;
+.about-content {
+    max-width: 800px;
 }
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-    gap: 25px;
-    margin-top: 35px;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 22px;
+    margin-top: 30px;
 }
 
 .card {
-    background: #111d34;
-    border: 1px solid #203654;
-    border-radius: 14px;
-    overflow: hidden;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-6px);
-    border-color: #35c5ff;
-}
-
-.card img {
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    display: block;
-}
-
-.card-content {
+    background: #0d223b;
+    border: 1px solid #174465;
+    border-radius: 12px;
     padding: 22px;
 }
 
 .card h3 {
-    color: #35c5ff;
-    margin-bottom: 10px;
+    color: #38d9ff;
+    margin-bottom: 8px;
 }
 
-.card p {
-    color: #b8c5d9;
-    font-size: 14px;
+.project img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    display: block;
 }
 
-.tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 25px;
+.project {
+    overflow: hidden;
 }
 
-.tags span {
-    background: #142846;
-    color: #61d3ff;
-    border: 1px solid #24496a;
-    padding: 9px 15px;
-    border-radius: 20px;
-    font-size: 13px;
-}
-
-.journey {
-    background: #0d1528;
+.interest {
+    display: inline-block;
+    padding: 10px 16px;
+    margin: 6px;
+    background: #102b47;
+    border: 1px solid #1b597b;
+    border-radius: 25px;
+    color: #d6f5ff;
 }
 
 footer {
+    background: #091a30;
     text-align: center;
-    padding: 30px;
-    color: #9eacc2;
-    border-top: 1px solid #203654;
+    padding: 35px 10%;
+    border-top: 1px solid #163957;
 }
 
-footer span {
-    color: #35c5ff;
+footer a {
+    color: #38d9ff;
+    text-decoration: none;
 }
 
-@media (max-width: 600px) {
+@media(max-width: 650px) {
     header {
         flex-direction: column;
         gap: 12px;
@@ -173,10 +172,11 @@ footer span {
 
     nav a {
         margin: 0 7px;
+        font-size: 12px;
     }
 
-    .hero {
-        padding: 90px 8%;
+    section {
+        padding: 60px 7%;
     }
 }
 </style>
@@ -188,115 +188,123 @@ footer span {
     <div class="logo">LYTON.</div>
     <nav>
         <a href="#about">About</a>
+        <a href="#education">Education</a>
         <a href="#projects">Projects</a>
         <a href="#journey">Journey</a>
+        <a href="#contact">Contact</a>
     </nav>
 </header>
 
 <section class="hero">
-    <h1>Ideas become <span>possibilities.</span></h1>
+    <div class="tag">CREATIVITY MEETS TECHNOLOGY</div>
+    <h1>Ideas become<br><span>possibilities.</span></h1>
     <p>
-        Creativity meets technology. Exploring digital design,
-        computer science and the possibilities of artificial intelligence.
+        I am Nakawoojwa Lyton, a creative thinker exploring
+        technology, innovation and the possibilities of tomorrow.
     </p>
+    <a class="btn" href="#projects">Explore My Work</a>
 </section>
 
-<section class="section" id="about">
-    <h2>About <span>Me</span></h2>
-    <p class="description">
-        I am an aspiring technology enthusiast from Uganda with an
-        interest in Computer Science, Artificial Intelligence and
-        digital creativity. I enjoy exploring technology, learning
-        new skills and turning ideas into meaningful projects.
-    </p>
+<section id="about">
+    <h2>About Me</h2>
+    <div class="about-content">
+        <p>
+            I am Nakawoojwa Lyton, a Ugandan student with a growing
+            passion for technology, creativity and innovation.
+            My academic background in Art and Design, Entrepreneurship,
+            History and ICT has shaped my interest in combining
+            creative thinking with technology.
+        </p>
+        <br>
+        <p>
+            I am eager to study Computer Science, develop practical
+            skills and build solutions that make a difference.
+            I believe creativity and technology can work together
+            to solve real-world challenges.
+        </p>
+    </div>
 </section>
 
-<section class="section" id="projects">
-    <h2>Selected <span>Work</span></h2>
-    <p class="description">
-        A collection of creative concepts, digital design explorations
-        and AI-assisted projects.
-    </p>
+<section id="education">
+    <h2>Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Light Secondary and Vocational School</h3>
+            <p>Bulenga, Uganda</p>
+            <p>Earlier secondary education.</p>
+        </div>
+
+        <div class="card">
+            <h3>Shepherd High School</h3>
+            <p>Katovu, Uganda</p>
+            <p>Continued from Senior Two, Term Two through Senior Six.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Selected Work</h2>
+    <p>Creative concepts and digital design explorations under LYTON.</p>
 
     <div class="cards">
+        <div class="card project">
+            <img src="Images/brand-identity.png" alt="LYTON brand identity concept">
+            <h3>Brand Identity</h3>
+            <p>Exploring visual identity, branding and creative direction.</p>
+        </div>
 
-     
-<div class="card">
-    <img src="Images/brand-identity.png" alt="LYTON brand identity">
-    <div class="card-content">
-        <h3>LYTON Brand Identity</h3>
-        <p>
-            Designed a visual identity for LYTON, exploring
-            logo creation, colour theory, typography and
-            brand presentation.
-        </p>
-    </div>
-</div>
+        <div class="card project">
+            <img src="Images/digital-designs.png" alt="LYTON digital designs poster">
+            <h3>Digital Designs</h3>
+            <p>Promotional design concepts and digital creativity.</p>
+        </div>
 
-<div class="card">
-    <img src="Images/digital-designs.png" alt="LYTON digital designs">
-    <div class="card-content">
-        <h3>LYTON Digital Designs</h3>
-        <p>
-            Developed a promotional design concept using
-            digital creativity, visual communication and
-            modern design principles.
-        </p>
-    </div>
-</div>
-
-<div class="card">
-    <img src="Images/keep-going.png" alt="Keep Going motivational poster">
-    <div class="card-content">
-        <h3>AI Motivational Posters</h3>
-        <p>
-            Explored AI-assisted design through visual
-            storytelling, typography and motivational
-            messaging.
-        </p>
-    </div>
-</div>
-
-
+        <div class="card project">
+            <img src="Images/keep-going.png" alt="Keep Going motivational poster">
+            <h3>Visual Storytelling</h3>
+            <p>Exploring visual communication through motivational artwork.</p>
+        </div>
     </div>
 </section>
 
-<section class="section">
-    <h2>Areas of <span>Interest</span></h2>
-    <div class="tags">
-        <span>Computer Science</span>
-        <span>Artificial Intelligence</span>
-        <span>Web Development</span>
-        <span>Digital Design</span>
-        <span>Entrepreneurship</span>
-        <span>Innovation</span>
+<section id="interests">
+    <h2>Areas of Interest</h2>
+    <div>
+        <span class="interest">Computer Science</span>
+        <span class="interest">Artificial Intelligence</span>
+        <span class="interest">Web Development</span>
+        <span class="interest">Digital Design</span>
+        <span class="interest">Entrepreneurship</span>
+        <span class="interest">Innovation</span>
     </div>
 </section>
 
-<section class="section journey" id="journey">
-    <h2>My <span>Journey</span></h2>
-    <p class="description">
-        My journey into technology is just beginning. I am committed
-        to developing my skills, learning programming, exploring
-        emerging technologies and building solutions that can make
-        a positive difference.
+<section id="journey">
+    <h2>My Journey</h2>
+    <p>
+        My journey is driven by curiosity, creativity and a desire
+        to understand what technology can make possible.
+        I am working towards gaining the knowledge and skills
+        to create useful digital solutions and contribute to
+        the future of technology.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Get in Touch</h2>
+    <p><strong>Name:</strong> Nakawoojwa Lyton</p>
+    <p><strong>Brand:</strong> LYTON</p>
+    <p><strong>Email:</strong>
+        <a href="mailto:lytontess@gmail.com" style="color:#38d9ff;">
+            lytontess@gmail.com
+        </a>
     </p>
 </section>
 
 <footer>
-   <section class="section" id="contact">
-<h2>Get in <span>Touch</span></h2>
-<p class="description">
-I am open to learning opportunities, collaborations and connections with people who share an interest in technology and creativity.
-</p>
-<p style="margin-top:20px">
-Email: <a href="mailto:lytontess@gmail.com" style="color:#35c5ff">lytontess@gmail.com</a>
-</p>
-</section>
-
-<footer>
-<p>LYTON — <span>Creativity Meets Technology</span></p>
-<p>Learning. Creating. Building.</p>
+    <h3>LYTON.</h3>
+    <p>Creativity Meets Technology</p>
+    <p>© 2026 Nakawoojwa Lyton. All rights reserved.</p>
 </footer>
 
 </body>
